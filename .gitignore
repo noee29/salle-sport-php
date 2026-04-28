@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Modèles / fichiers lourds
+*.pkl
+
+# Environnement
+.env
+
+# Node (au cas où)
+node_modules/
+
+# Fichiers de documentation
+*.doc
+*.docx
+*.pdf
+
+# Optionnel (souvent utile)
+.DS_Store
+Thumbs.db
